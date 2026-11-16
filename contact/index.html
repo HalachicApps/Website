@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact · Halachic Applications</title>
+<meta name="description" content="Contact Halachic Applications LLC by email or phone about Shemesh and our other apps.">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=Frank+Ruhl+Libre:wght@500&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="../" aria-label="Halachic Applications home">
+      <img class="brand-mark" src="../img/logos/halachic-applications.svg" alt="" width="30" height="30">
+      Halachic Applications
+    </a>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav" aria-label="Menu">
+      <svg class="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16"/><path d="M4 12h16"/><path d="M4 17h16"/></svg>
+      <svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12"/><path d="M18 6 6 18"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="../shemesh/">Shemesh</a>
+      <a href="../shabbos-list/">Shabbos List</a>
+      <a href="./" aria-current="page">Contact</a>
+      <a class="nav-cta" href="../shemesh/download/">Download</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <style>
+    .contact-page { max-width: 44rem; display: grid; gap: 2.25rem; }
+    .contact-page section { padding: 0; display: grid; gap: 0.75rem; }
+    .contact-page h2 { font-size: clamp(1.3rem, 2.4vw, 1.6rem); }
+    .contact-page p { color: var(--muted); }
+    .contact-page a:not(.email) { color: var(--primary); }
+    .contact-page .email-row { justify-content: flex-start; }
+    .contact-page .email { display: inline-block; }
+  </style>
+
+  <div class="wrap hero" style="padding-bottom:0">
+    <span class="eyebrow">Contact</span>
+    <h1>Get in touch</h1>
+    <p class="lede">Questions, ideas, or a time that doesn’t match your luach? We read every message.</p>
+  </div>
+
+  <section style="padding-top:2rem">
+    <div class="wrap"><div class="contact-page">
+
+      <section>
+        <h2>Email</h2>
+        <p>The best way to reach us. If a zman doesn’t match your luach, include the date, place and time you expected.</p>
+        <div class="email-row">
+          <a class="email" href="mailto:halachicapplications@gmail.com" id="email">halachicapplications@gmail.com</a>
+          <button class="copy" type="button" data-copy="email">Copy</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Phone</h2>
+        <p>You can also call or text us. If we miss your call, leave a message and we’ll get back to you.</p>
+        <div class="email-row">
+          <a class="email" href="tel:+12162502587" id="phone">(216) 250-2587</a>
+          <button class="copy" type="button" data-copy="phone">Copy</button>
+        </div>
+      </section>
+
+      <section>
+        <h2>Shemesh support</h2>
+        <p>For questions about Shemesh – Zmanim Alarm Clock, including Pro codes, you can also write to <a href="mailto:shemeshalarmclock@gmail.com">shemeshalarmclock@gmail.com</a>.</p>
+      </section>
+
+      <section>
+        <h2>Who we are</h2>
+        <p>Halachic Applications LLC makes Android apps for the Jewish day, like Shemesh and the Shabbos List.</p>
+      </section>
+
+    </div></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Halachic Applications LLC</span>
+    <a href="../shemesh/privacy/">Privacy policy</a>
+    <a href="../shemesh/terms/">Terms of Service</a>
+    <span>Zmanim are calculated, not a psak. Ask your rav when in doubt.</span>
+  </div>
+</footer>
+
+<script src="../js/site.js"></script>
+</body>
+</html>
