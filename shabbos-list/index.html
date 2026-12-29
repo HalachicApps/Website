@@ -3,9 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Shabbos List · Halachic Applications</title>
-<meta name="description" content="Shabbos List is a shared to-do list for getting the house ready for Shabbos. Make it once; it starts fresh every week. In development for Android.">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<title>Lekavod – Shabbos List · Halachic Applications</title>
+<meta name="description" content="Lekavod is a Shabbos list for Android. Make it once; it starts fresh every week, counts down to candle lighting and shows who is doing what.">
+<meta property="og:title" content="Lekavod – Shabbos List">
+<meta property="og:description" content="Ready for Shabbos, together. A list that starts fresh every week and counts down to candle lighting.">
+<meta property="og:image" content="https://halachicapplications.com/img/lekavod-og.png">
+<meta property="og:url" content="https://halachicapplications.com/shabbos-list/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../img/logos/lekavod.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,9 +31,8 @@
     </button>
     <nav class="nav" id="nav" aria-label="Main">
       <a href="../shemesh/">Shemesh</a>
-      <a href="./" aria-current="page">Shabbos List</a>
+      <a href="./" aria-current="page">Lekavod</a>
       <a href="../contact/">Contact</a>
-      <a class="nav-cta" href="../shemesh/download/">Download</a>
     </nav>
   </div>
 </header>
@@ -36,36 +40,92 @@
 <main id="top">
   <div class="wrap hero">
     <div class="app-id big">
-      <img class="app-icon" src="../img/logos/shabbos-list.svg" alt="" width="72" height="72">
+      <img class="app-icon" src="../img/logos/lekavod.svg" alt="" width="72" height="72">
       <div>
-        <span class="eyebrow">Shabbos List</span>
-        <div class="chips"><span class="chip">In development</span><span class="chip">Android</span></div>
+        <span class="eyebrow">Lekavod – Shabbos List</span>
+        <div class="chips"><span class="chip">In testing</span><span class="chip">Android 7 and up</span></div>
       </div>
     </div>
     <h1>Ready for Shabbos, together.</h1>
-    <p class="lede">A shared to-do list for getting the house ready for Shabbos. Make the list once. Each week it starts fresh, and everyone in the family can see what is left and who is doing it.</p>
+    <p class="lede">A list for getting the house ready for Shabbos and Yom Tov. Make it once. Each week it starts fresh, counts down to candle lighting, and shows what is left and who is doing it.</p>
     <div class="actions">
-      <a class="btn btn-primary" href="mailto:halachicapplications@gmail.com?subject=Shabbos%20List%20early%20access">
+      <a class="btn btn-primary" href="mailto:lekavodapp@gmail.com?subject=Lekavod%20early%20access">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
         Ask for early access
       </a>
+      <a class="btn btn-ghost" href="#features">See what it does</a>
     </div>
   </div>
 
-  <section style="padding-top:2rem">
-    <div class="wrap split">
-      <div style="display:grid;gap:.75rem;min-width:0">
-        <span class="eyebrow">Planned features</span>
-        <h2>The list that runs itself</h2>
-        <p class="lede">Friday afternoon shouldn’t depend on someone remembering. The list knows which week it is and who is doing what.</p>
+  <section id="screens">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Screens</span>
+        <h2>Friday, at a glance</h2>
+        <p class="lede">Light or dark, following your phone. Checking something off is one tap.</p>
       </div>
-      <ul class="checklist" aria-label="Planned features">
-        <li><span class="box" aria-hidden="true"></span><div><strong>Resets after Shabbos</strong><span class="d">The list clears itself on Motzei Shabbos, ready for next week.</span></div></li>
-        <li><span class="box" aria-hidden="true"></span><div><strong>Assign tasks</strong><span class="d">Give each job to a family member so nothing is done twice or forgotten.</span></div></li>
-        <li><span class="box" aria-hidden="true"></span><div><strong>Group tasks</strong><span class="d">Kitchen, table, lights, timers: keep related jobs together.</span></div></li>
-        <li><span class="box" aria-hidden="true"></span><div><strong>Only when needed</strong><span class="d">Tasks that show up only for some weeks, like guests or a Yom Tov that follows Shabbos.</span></div></li>
-        <li><span class="box" aria-hidden="true"></span><div><strong>Reusable templates</strong><span class="d">Start from a ready-made list and change it to fit your home.</span></div></li>
-      </ul>
+      <div class="shots">
+        <figure class="shot"><img src="../img/lekavod-week.webp" alt="This week: candle lighting at 4:27 PM, progress bars for your tasks and everyone’s, then the tasks for today with their times" loading="lazy" width="540" height="1110"><figcaption>This week at a glance</figcaption></figure>
+        <figure class="shot"><img src="../img/lekavod-person.webp" alt="The list by person in dark mode, with how many each has done" loading="lazy" width="540" height="1110"><figcaption>Who is doing what</figcaption></figure>
+        <figure class="shot"><img src="../img/lekavod-light.webp" alt="Before you light, in large type: last-minute tasks and a short checklist, 18 minutes before candle lighting" loading="lazy" width="540" height="1110"><figcaption>Before you light</figcaption></figure>
+        <figure class="shot"><img src="../img/lekavod-print.webp" alt="Print or share screen with a preview of the one page paper list" loading="lazy" width="540" height="1110"><figcaption>Print it for the fridge</figcaption></figure>
+        <figure class="shot"><img src="../img/lekavod-household.webp" alt="The Family tab for a household manager, with each person’s access" loading="lazy" width="540" height="1110"><figcaption>Your household</figcaption></figure>
+        <figure class="shot"><img src="../img/lekavod-access.webp" alt="Switches for what one person can see and do" loading="lazy" width="540" height="1110"><figcaption>You decide who can do what</figcaption></figure>
+      </div>
+      <p class="swipe-hint" aria-hidden="true">Swipe for more screens →</p>
+    </div>
+  </section>
+
+  <section id="features" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Features</span>
+        <h2>The list that runs itself</h2>
+      </div>
+      <div class="features">
+        <div class="feature">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/></svg>Counts down to candle lighting</h3>
+          <p>The list belongs to the coming Shabbos or Yom Tov, with candle lighting for your location. Tasks can have a time to start or be done by, and you are warned about anything that would run too late.</p>
+        </div>
+        <div class="feature">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/></svg>Starts fresh by itself</h3>
+          <p>After Shabbos the checks clear and the next list is ready. A three day Yom Tov is one list, with each thing labeled for its day.</p>
+        </div>
+        <div class="feature">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16"/><path d="M4 12h10"/><path d="M4 18h6"/></svg>Only what this week needs</h3>
+          <p>Winter, summer, guests or away: groups add, hide or move tasks. Some turn on by themselves. Early Shabbos moves everything earlier.</p>
+        </div>
+        <div class="feature">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5"/><path d="M16 5a3 3 0 0 1 0 6"/><path d="M18 15c2 1 3 3 3 5"/></svg>Who is doing what</h3>
+          <p>Give a task to one person, any of several, or everyone. Take turns for the shower, and see your own tasks by themselves. Nobody needs a phone to be on the list.</p>
+        </div>
+        <div class="feature">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 7 2 2 4-4"/><path d="m3 17 2 2 4-4"/><path d="M13 6h8"/><path d="M13 12h8"/><path d="M13 18h8"/></svg>Steps and last minute</h3>
+          <p>Break a job into steps, have one wait for another, and keep the last-minute things apart. “Before you light” shows them in large type.</p>
+        </div>
+        <div class="feature">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></svg>Print it for the fridge</h3>
+          <p>A paper list, cards or by time, with boxes to check, fit on one page. Or share it as a PDF.</p>
+        </div>
+        <div class="feature">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>Reminders, if you want them</h3>
+          <p>A notification or alarm before candle lighting or for any task. Nothing sounds once Shabbos or Yom Tov starts.</p>
+        </div>
+        <div class="feature">
+          <h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>Private</h3>
+          <p>No account and no ads. Your list stays on your phone unless you share it with your household.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pro" style="padding-top:0">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Lekavod Pro</span>
+        <h2>One list on everyone’s phone</h2>
+        <p class="lede">Create a household and invite your family with a code. You choose what each person can see and change, so a child can see just their own jobs. Changes made offline catch up later. Joining a household is free. During testing, Pro is turned on with a code from us.</p>
+      </div>
     </div>
   </section>
 
@@ -74,9 +134,9 @@
       <div class="cta-band">
         <div>
           <h2>Want to try it early?</h2>
-          <p>Email us and we’ll let you know when a test version is ready.</p>
+          <p>Email us and we’ll send you a test version.</p>
         </div>
-        <a class="btn" href="mailto:halachicapplications@gmail.com?subject=Shabbos%20List%20early%20access">Ask for early access</a>
+        <a class="btn" href="mailto:lekavodapp@gmail.com?subject=Lekavod%20early%20access">Ask for early access</a>
       </div>
     </div>
   </section>
@@ -87,11 +147,11 @@
     <div class="wrap contact">
       <div>
         <span class="eyebrow">Contact</span>
-        <h2>Ideas for the list?</h2>
+        <h2>Ideas for Lekavod?</h2>
         <p class="lede">Tell us what your family’s Erev Shabbos looks like. It helps us build the right thing.</p>
       </div>
       <div class="email-row">
-        <a class="email" href="mailto:halachicapplications@gmail.com" id="email">halachicapplications@gmail.com</a>
+        <a class="email" href="mailto:lekavodapp@gmail.com" id="email">lekavodapp@gmail.com</a>
         <button class="copy" type="button" data-copy="email">Copy</button>
       </div>
     </div>
