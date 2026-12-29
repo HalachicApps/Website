@@ -10,7 +10,7 @@ The Halachic Applications website, served by GitHub Pages from this repository.
 | Shemesh privacy policy (`/shemesh/privacy/`) | `shemesh/privacy/index.html` |
 | Shemesh Terms of Service (`/shemesh/terms/`) | `shemesh/terms/index.html` |
 | Old Alarm Clock links (`/alarm-clock/`, `/alarm-clock/download/`) | redirect pages in `alarm-clock/` |
-| Lekavod – Shabbos List (`/shabbos-list/`) | `shabbos-list/index.html` |
+| Lekavod – Shabbos List (`/lekavod/`) | `lekavod/index.html` (`/shabbos-list/` redirects here) |
 
 - Shared styles are in `css/site.css`, the menu and copy buttons in `js/site.js`, and Shemesh's zmanim arc in `js/dayarc.js`.
 - Screenshots and logos are in `img/`, the Shemesh APK in `downloads/`.
@@ -29,4 +29,4 @@ Run `python -m http.server 8080 --bind 127.0.0.1` in this folder and open http:/
 
 ## Lekavod test download
 
-`lekavod/` (unlinked, `noindex`) and `downloads/lekavod-<version>.apk`. Don't link to it from other pages yet. `lekavod/version.json` tells installed apps there is a newer version, so update it with each new APK.
+`lekavod/download/` (unlinked, `noindex`) and `downloads/lekavod-<version>.apk`. Don't link to it from other pages yet. `lekavod/version.json` tells installed apps there is a newer version, so update it with each new APK.
